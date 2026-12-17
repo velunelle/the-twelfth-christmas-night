@@ -1,4 +1,4 @@
-export const DEFAULT_CONTENT={title:'第十二个圣诞夜',english:'THE TWELFTH CHRISTMAS NIGHT',tagline:'在第十二声钟响里，与你相见。',poems:[
+export const DEFAULT_CONTENT={title:'第12个圣诞夜',english:'THE TWELFTH CHRISTMAS NIGHT',tagline:'在第十二声钟响里，与你相见。',poems:[
 {text:'很多节日\n与我无关\n但与我们有关\n与想见你的心有关\n与我想要对你生命中\n一个平凡的红绿相间的日子\n做点什么的野心有关',credit:'《我们的树没有种在圣诞》'},
 {text:'天上的星星\n我踮起脚也摘不下来\n我只能给你我所拥有的：\n能自由支配的全部时间\n用时间换回来的钱\n用钱买不到的那种\n刻着你名字的爱',credit:''},
 {text:'这里刚下过一场雪\n仿佛人间的爱都落到低处',credit:'黄礼孩《窗下》'},

@@ -469,7 +469,7 @@ frame(performance.now());progress(9,'城市已准备 · 100%');
 ui.intro.classList.add('ready');
 window.__worldReady=true;
 document.getElementById('enter-free').disabled=false;document.getElementById('enter-tour').disabled=false;
-ui.status.textContent='第十二个圣诞夜，等你进入。';
+ui.status.textContent='第12个圣诞夜，等你进入。';
 document.getElementById('opening')?.contentWindow.postMessage({type:'city:ready'},location.origin);
 if (params.has('skip') || pose.at) ui.intro.classList.add('gone');
 // for poking at from the console

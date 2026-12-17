@@ -1,0 +1,40 @@
+name: Publish the Christmas night demo
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'versions/current/dist/**'
+      - '.github/workflows/pages.yml'
+  workflow_dispatch:
+
+concurrency:
+  group: christmas-night-pages
+  cancel-in-progress: false
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/configure-pages@v5
+      - name: Check the demo entry point
+        run: test -s versions/current/dist/index.html
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: versions/current/dist
+
+  publish:
+    needs: package
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deploy

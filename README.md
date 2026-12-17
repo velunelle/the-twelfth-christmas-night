@@ -1,8 +1,8 @@
 # 第12个圣诞夜
 
-[进入雪夜](https://snowfall-nocturne-velunelle.fuzzy-egret-1442.chatgpt.site/)　·　[当前版源码](versions/current/)
+[试玩《第12个圣诞夜》](https://snowfall-nocturne-velunelle.fuzzy-egret-1442.chatgpt.site/)　·　[《第12个圣诞夜》当前版本源码](versions/current/)
 
-一座可以步行探索的圣诞城市。沿街走进室内，或开启电影漫游，让镜头带你穿过雨雪交替的街区。支持背景音乐和文案编辑。
+《第12个圣诞夜》是一座可以步行探索的圣诞城市。沿街走进室内，或开启电影漫游，让镜头带你穿过雨雪交替的街区。支持背景音乐和文案编辑。
 
 **Three.js · WebGL 2**　手机建议横屏体验。
 

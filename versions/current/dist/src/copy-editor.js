@@ -11,5 +11,5 @@ $('copy-close').onclick=()=>{panel.hidden=true;document.body.classList.remove('e
 $('copy-save').onclick=()=>{try{saveContent(collect());$('copy-feedback').textContent='已保存。重新进入后，招牌与界面文字会一起更新。';}catch{$('copy-feedback').textContent='未能保存，请先导出备份。';}};
 $('copy-apply').onclick=()=>{saveContent(collect());location.reload();};
 $('copy-reset').onclick=()=>{resetContent();populate();$('copy-feedback').textContent='已恢复本版本原文。';};
-$('copy-export').onclick=()=>{const url=URL.createObjectURL(new Blob([JSON.stringify(collect(),null,2)],{type:'application/json'})),a=document.createElement('a');a.href=url;a.download='第十二个圣诞夜-文案.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);};
+$('copy-export').onclick=()=>{const url=URL.createObjectURL(new Blob([JSON.stringify(collect(),null,2)],{type:'application/json'})),a=document.createElement('a');a.href=url;a.download='第12个圣诞夜-文案.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);};
 $('copy-import').onchange=async e=>{try{const d=JSON.parse(await e.target.files[0].text());if(typeof d.title!=='string'||!Array.isArray(d.poems)||d.poems.length!==6||d.poems.some(p=>typeof p.text!=='string'||typeof p.credit!=='string'))throw Error();saveContent({...content,...d});populate();$('copy-feedback').textContent='已导入，请点击“应用并重新进入”。';}catch{$('copy-feedback').textContent='请选择之前导出的文案 JSON 文件。';}};

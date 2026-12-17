@@ -1,11 +1,13 @@
-# 第十二个圣诞夜
+# 第12个圣诞夜
 
 在线版本：https://snowfall-nocturne-velunelle.fuzzy-egret-1442.chatgpt.site/
 
 ## 文件怎么用
 
+以下三种离线交付保留当时的文件名；仓库中的在线版入口是下方的 `dist/index.html`。
+
 - `第十二个圣诞夜_独立版.html`：引擎、代码、模型、纹理、字体和开场都已打包进一个 HTML。无需 CDN；用支持 WebGL 2 的浏览器打开。手机文件管理器的预览窗口可能不提供三维图形，请选择浏览器打开。
-- `dist/index.html`：多文件网站入口。请保留整个 dist 文件夹。进入项目目录运行 `python3 dist/serve.py`，浏览器打开 `http://localhost:5179`。手机和电脑在同一网络时，可通过电脑的局域网 IP 和 5179 端口访问。
+- [`dist/index.html`](dist/index.html)：多文件网站入口。请保留整个 dist 文件夹。进入项目目录运行 `python3 dist/serve.py`，浏览器打开 `http://localhost:5179`。手机和电脑在同一网络时，可通过电脑的局域网 IP 和 5179 端口访问。
 - `第十二个圣诞夜_源码汇总.txt`：按路径排列的可编辑文本源码。模型、纹理、音频等二进制文件在完整 ZIP 的 dist/assets 中。
 - `第十二个圣诞夜_完整源码.zip`：完整网站源文件，以及 portable 文件夹中的独立 HTML、源码文本和本说明。保留这一份 ZIP 即包含全部交付格式。
 
